@@ -128,3 +128,7 @@ Before distributing a release APK:
 8. keep an authorized physical card available throughout testing;
 9. write release notes that call out security or compatibility changes; and
 10. publish the SHA-256 with the release artifact.
+
+## Continuous-integration debug APK
+
+Pushes to `main` and `feature/**` run the Android GitHub Actions build. After a successful run, download the `teslakey-debug-apk` artifact from the run's **Artifacts** section. The artifact is retained for 14 days and contains the debug APK for device testing.
