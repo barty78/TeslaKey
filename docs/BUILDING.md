@@ -131,4 +131,7 @@ Before distributing a release APK:
 
 ## Continuous-integration debug APK
 
-Pushes to `main` and `feature/**` run the Android GitHub Actions build. After a successful run, download the `teslakey-debug-apk` artifact from the run's **Artifacts** section. The artifact is retained for 14 days and contains the debug APK for device testing.
+Pushes to `main` and `feature/**`, as well as pull requests, run the Android
+GitHub Actions build. After a successful run, download the `teslakey-debug-apk`
+artifact from the run's **Artifacts** section. The artifact is retained for 14
+days and contains the debug APK for device testing.
