@@ -4,7 +4,9 @@ on:
   push:
     branches:
       - main
+      - "feature/**"
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -30,3 +32,11 @@ jobs:
 
       - name: Test, lint, and build
         run: ./gradlew testDebugUnitTest lintDebug assembleDebug assembleRelease
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: teslakey-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 14
