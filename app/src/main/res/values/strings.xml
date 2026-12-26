@@ -11,4 +11,12 @@
     <string name="require_unlock">Require unlocked watch</string>
     <string name="secure_nfc_forces_unlock">Secure NFC requires an unlocked watch</string>
     <string name="use_hint">Enroll once with an existing key card. Then tap the watch to the B-pillar to lock or unlock, and to the console reader to drive.</string>
+    <string name="ble_heading">Bluetooth discovery (experimental)</string>
+    <string name="ble_scan_start">Scan nearby devices</string>
+    <string name="ble_scan_stop">Stop scan</string>
+    <string name="ble_idle">Scan only runs while this screen is open.</string>
+    <string name="ble_scanning">Scanning for nearby BLE devices…</string>
+    <string name="ble_permission">Bluetooth scan permission is required.</string>
+    <string name="ble_unavailable">Bluetooth LE is unavailable or turned off.</string>
+    <string name="ble_no_results">No BLE advertisements received yet.</string>
 </resources>
