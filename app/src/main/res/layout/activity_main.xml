@@ -3,22 +3,19 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fillViewport="true">
-
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="center_horizontal"
         android:orientation="vertical"
-        android:paddingHorizontal="28dp"
-        android:paddingTop="28dp"
-        android:paddingBottom="36dp">
-
+        android:paddingHorizontal="24dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="32dp">
         <ImageView
             android:layout_width="44dp"
             android:layout_height="44dp"
             android:contentDescription="@null"
             android:src="@drawable/ic_key_card" />
-
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -26,7 +23,6 @@
             android:text="@string/app_name"
             android:textAppearance="@android:style/TextAppearance.DeviceDefault.Large"
             android:textStyle="bold" />
-
         <TextView
             android:id="@+id/status"
             android:layout_width="match_parent"
@@ -36,7 +32,6 @@
             android:text="@string/status_starting"
             android:textAlignment="center"
             android:textAppearance="@android:style/TextAppearance.DeviceDefault.Medium" />
-
         <TextView
             android:id="@+id/key_security"
             android:layout_width="match_parent"
@@ -45,7 +40,6 @@
             android:gravity="center"
             android:textAlignment="center"
             android:textAppearance="@android:style/TextAppearance.DeviceDefault.Small" />
-
         <Switch
             android:id="@+id/require_unlock"
             android:layout_width="wrap_content"
@@ -53,13 +47,33 @@
             android:layout_marginTop="12dp"
             android:checked="true"
             android:text="@string/require_unlock" />
-
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:gravity="center"
             android:text="@string/use_hint"
+            android:textAlignment="center"
+            android:textAppearance="@android:style/TextAppearance.DeviceDefault.Small" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/ble_heading"
+            android:textStyle="bold"
+            android:gravity="center" />
+        <Button
+            android:id="@+id/ble_scan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/ble_scan_start" />
+        <TextView
+            android:id="@+id/ble_results"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/ble_idle"
             android:textAlignment="center"
             android:textAppearance="@android:style/TextAppearance.DeviceDefault.Small" />
     </LinearLayout>
