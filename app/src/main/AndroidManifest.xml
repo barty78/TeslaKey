@@ -3,18 +3,13 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <uses-permission android:name="android.permission.NFC" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
 
-    <uses-feature
-        android:name="android.hardware.type.watch"
-        android:required="true" />
-    <uses-feature
-        android:name="android.hardware.nfc"
-        android:required="true"
-        tools:ignore="UnnecessaryRequiredFeature" />
-    <uses-feature
-        android:name="android.hardware.nfc.hce"
-        android:required="true"
-        tools:ignore="UnnecessaryRequiredFeature" />
+    <uses-feature android:name="android.hardware.type.watch" android:required="true" />
+    <uses-feature android:name="android.hardware.nfc" android:required="true" tools:ignore="UnnecessaryRequiredFeature" />
+    <uses-feature android:name="android.hardware.nfc.hce" android:required="true" tools:ignore="UnnecessaryRequiredFeature" />
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="true" />
 
     <application
         android:allowBackup="false"
@@ -26,13 +21,8 @@
         android:theme="@style/Theme.TeslaKey"
         android:usesCleartextTraffic="false">
 
-        <uses-library
-            android:name="com.google.android.wearable"
-            android:required="true" />
-
-        <meta-data
-            android:name="com.google.android.wearable.standalone"
-            android:value="true" />
+        <uses-library android:name="com.google.android.wearable" android:required="true" />
+        <meta-data android:name="com.google.android.wearable.standalone" android:value="true" />
 
         <activity
             android:name=".MainActivity"
@@ -57,5 +47,4 @@
                 android:resource="@xml/tesla_key_apdu_service" />
         </service>
     </application>
-
 </manifest>
